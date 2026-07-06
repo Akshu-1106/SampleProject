@@ -5,14 +5,14 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building Project...'
-                bat 'python hello.py'
+                bat '"C:\\Users\\aksha\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" hello.py'
             }
         }
 
         stage('Test') {
             steps {
                 echo 'Running Tests...'
-                bat 'python test.py'
+                bat '"C:\\Users\\aksha\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" test.py'
             }
         }
 
